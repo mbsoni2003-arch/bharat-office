@@ -2,7 +2,8 @@
 
 A fast, sovereign, pure-Rust desktop office suite inspired by **Microsoft Office 2007+**, built with `egui` and designed for Indian languages, government/legal/academic workflows, and offline privacy.
 
-> **Core Trio:** **Bharat Writer** (Word) · **Bharat Calc** (Excel) · **Bharat Slides** (PowerPoint)
+> **Core Trio:** **Bharat Writer** (Word) · **Bharat Calc** (Excel) · **Bharat Slides** (PowerPoint)  
+> **Author & Website:** Mihir Soni · [mihirautomation.in](https://mihirautomation.in)
 
 ---
 
