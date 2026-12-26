@@ -5,6 +5,11 @@ A fast, sovereign, pure-Rust desktop office suite inspired by **Microsoft Office
 > **Core Trio:** **Bharat Writer** (Word) · **Bharat Calc** (Excel) · **Bharat Slides** (PowerPoint)  
 > **Author & Website:** Mihir Soni · [mihirautomation.in](https://mihirautomation.in)
 
+> **Canary Version — Not Ready for Daily Usage Yet**  
+> I want Indians to have a real, homegrown option alongside **Microsoft Office** — so I am building **Bharat Office** to look and feel as close to Microsoft Office as possible, completely offline and built in pure Rust. This is an early **Canary preview** I am actively working on next after **M-ITR & M-GST** ([mihirautomation.in/bharat-office](https://mihirautomation.in/bharat-office)). It is **not production-ready yet**, but you can try it today!  
+> **Join the journey:** Star the repo, test Canary builds on non-critical files, [open issues](https://github.com/mbsoni2003-arch/bharat-office/issues) for bugs or UI differences vs MS Office, or send pull requests — let's build India's office suite together.
+
+
 ---
 
 ## Screenshots
@@ -120,3 +125,4 @@ Bharat Office is built exclusively on open-source software. Full license texts a
 ## License
 
 Dual-licensed under **MIT OR Apache-2.0** — see [LICENSE-MIT](LICENSE-MIT) and [LICENSE-APACHE](LICENSE-APACHE).
+
