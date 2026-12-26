@@ -1,0 +1,19 @@
+[package]
+name = "bharat-backstage"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Full MS Office–style Backstage Studio for Bharat Office: Home/Templates, Open/Pinned, Info & Protect, Print Preview, Export, Options (Themes & x2t path picker), and About."
+
+[lints]
+workspace = true
+
+[dependencies]
+egui = { workspace = true }
+rfd = { workspace = true }
+serde_json = { workspace = true }
+bharat-design = { workspace = true }
+bharat-indic = { workspace = true }
+bharat-templates = { workspace = true }
+wordcraft-doc = { workspace = true }
+wordcraft-engine = { workspace = true }

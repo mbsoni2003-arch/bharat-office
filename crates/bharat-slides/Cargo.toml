@@ -1,0 +1,18 @@
+[package]
+name = "bharat-slides"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "PowerPoint-style presentation core for Bharat Office: SlideDeck, Shapes/Tables/Charts/Comments, Themes, pure-Rust .pptx I/O, and LibreOffice Impress headless backend."
+
+[lints]
+workspace = true
+
+[dependencies]
+quick-xml = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+zip = { workspace = true }
+
+[dev-dependencies]
+serde_json = { workspace = true }

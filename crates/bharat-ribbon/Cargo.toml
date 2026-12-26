@@ -1,0 +1,19 @@
+[package]
+name = "bharat-ribbon"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Complete MS Office–parity floating Ribbon Card for Bharat Office: all 13+1 primary tabs, 7 contextual tabs, live galleries, custom user groups, and KeyTips."
+
+[lints]
+workspace = true
+
+[dependencies]
+egui = { workspace = true }
+serde_json = { workspace = true }
+bharat-design = { workspace = true }
+bharat-icons = { workspace = true }
+bharat-indic = { workspace = true }
+bharat-dialogs = { workspace = true }
+wordcraft-doc = { workspace = true }
+wordcraft-engine = { workspace = true }

@@ -1,0 +1,14 @@
+[package]
+name = "bharat-shell"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Shared Fluent UI shell for Bharat Office apps: Ribbon Display Options, Classic/Simplified density, Touch/Mouse mode, QAT (Alt+1..9), Status Bar customization, and ScreenTip styles."
+
+[lints]
+workspace = true
+
+[dependencies]
+egui = { workspace = true }
+serde = { workspace = true }
+bharat-design = { workspace = true }

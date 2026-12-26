@@ -1,0 +1,13 @@
+[package]
+name = "bharat-design"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Bharat Office Tricolour design system: themes, WCAG contrast checks, Chrome painters, and reusable Fluent-Indian widgets."
+
+[lints]
+workspace = true
+
+[dependencies]
+egui = { workspace = true }
+serde = { workspace = true }

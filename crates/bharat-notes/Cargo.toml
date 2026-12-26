@@ -1,0 +1,12 @@
+[package]
+name = "bharat-notes"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "OneNote-style hierarchical notebook core for Bharat Office: Notebooks → Sections → Pages, Tags, Rule Lines, Version History, and Recycle Bin."
+
+[lints]
+workspace = true
+
+[dependencies]
+serde = { workspace = true }

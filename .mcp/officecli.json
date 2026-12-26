@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "officecli": {
+      "command": "officecli",
+      "args": ["mcp"],
+      "env": {
+        "OFFICECLI_NO_AUTO_RESIDENT": "1"
+      }
+    }
+  }
+}

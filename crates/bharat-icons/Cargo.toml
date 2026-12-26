@@ -1,0 +1,12 @@
+[package]
+name = "bharat-icons"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Zero-asset crisp vector icon library for Bharat Office, rendered with egui::Painter."
+
+[lints]
+workspace = true
+
+[dependencies]
+egui = { workspace = true }

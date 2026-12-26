@@ -1,0 +1,17 @@
+[package]
+name = "bharat-panes"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "MS Office–parity docked side panes for Bharat Office: Navigation, Styles & Inspector, Clipboard History, Review/Comments/Changes, and Accessibility & Indic Readiness."
+
+[lints]
+workspace = true
+
+[dependencies]
+egui = { workspace = true }
+serde_json = { workspace = true }
+bharat-design = { workspace = true }
+bharat-indic = { workspace = true }
+wordcraft-doc = { workspace = true }
+wordcraft-engine = { workspace = true }

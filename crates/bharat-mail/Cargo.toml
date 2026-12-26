@@ -1,0 +1,12 @@
+[package]
+name = "bharat-mail"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Outlook-style mail & PIM core for Bharat Office: Folders, Messages, Flags, Quick Steps, Search, and Classic/Simplified layout modes."
+
+[lints]
+workspace = true
+
+[dependencies]
+serde = { workspace = true }

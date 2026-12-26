@@ -1,0 +1,14 @@
+[package]
+name = "bharat-dialogs"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "MS Office–style modal dialogs for Bharat Office: Find & Replace, Font, Paragraph, Page Setup (A4 India default), Word Count, and Table Grid Picker."
+
+[lints]
+workspace = true
+
+[dependencies]
+egui = { workspace = true }
+bharat-design = { workspace = true }
+serde_json = { workspace = true }

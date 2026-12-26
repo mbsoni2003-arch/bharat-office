@@ -1,0 +1,17 @@
+[package]
+name = "bharat-calc"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "India Green Excel-style spreadsheet engine for Bharat Office: sparse grid, A1 formula evaluator, SUM/AVERAGE/IF/GST functions, ₹ Lakh-Crore formatting, and CSV I/O."
+
+[lints]
+workspace = true
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+bharat-indic = { workspace = true }
+craft-xlsx = { workspace = true }
+craft-xml = { workspace = true }
+chrono = { workspace = true }

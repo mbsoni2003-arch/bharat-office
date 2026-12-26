@@ -1,0 +1,12 @@
+[package]
+name = "bharat-policy"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Enterprise policy, Cloud/ADMX precedence merge, and pluggable AI provider configuration for Bharat Office."
+
+[lints]
+workspace = true
+
+[dependencies]
+serde = { workspace = true }

@@ -1,0 +1,16 @@
+[package]
+name = "bharat-canvas"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Interactive multi-page document desk for Bharat Office: live blinking caret, drag selection, hit-testing, ruler, and smooth zoom."
+
+[lints]
+workspace = true
+
+[dependencies]
+egui = { workspace = true }
+bharat-design = { workspace = true }
+bharat-icons = { workspace = true }
+wordcraft-doc = { workspace = true }
+wordcraft-layout = { workspace = true }

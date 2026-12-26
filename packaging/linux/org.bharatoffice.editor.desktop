@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Bharat Office
+GenericName=Word Processor
+Comment=Hybrid word processor combining WordCraft's ribbon/shortcuts with ONLYOFFICE-powered theming and processing
+Exec=/home/mihirsoni/Documents/timepass/office/scripts/launch-bharat-office.sh %F
+Icon=/home/mihirsoni/Documents/timepass/office/wordcraft/packaging/linux/bharat-office-icon.png
+Terminal=false
+StartupNotify=true
+StartupWMClass=org.bharatoffice.editor
+Categories=Office;WordProcessor;Spreadsheet;Presentation;
+Keywords=bharat;office;word;processor;document;docx;doc;odt;rtf;writer;onlyoffice;
+MimeType=application/vnd.openxmlformats-officedocument.wordprocessingml.document;application/vnd.ms-word.document.macroEnabled.12;application/vnd.openxmlformats-officedocument.wordprocessingml.template;application/vnd.ms-word.template.macroEnabled.12;application/msword;application/msword-template;application/vnd.oasis.opendocument.text;application/vnd.oasis.opendocument.text-template;application/rtf;text/rtf;text/plain;text/markdown;text/x-tex;text/html;application/x-hwp;application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;application/vnd.ms-excel.sheet.macroEnabled.12;application/vnd.openxmlformats-officedocument.spreadsheetml.template;application/vnd.ms-excel.template.macroEnabled.12;application/vnd.ms-excel;application/vnd.oasis.opendocument.spreadsheet;text/csv;text/tab-separated-values;application/vnd.openxmlformats-officedocument.presentationml.presentation;application/vnd.ms-powerpoint.presentation.macroEnabled.12;application/vnd.openxmlformats-officedocument.presentationml.slideshow;application/vnd.openxmlformats-officedocument.presentationml.template;application/vnd.ms-powerpoint;application/vnd.oasis.opendocument.presentation;application/pdf;application/vnd.ms-officetheme;

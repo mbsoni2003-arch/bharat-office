@@ -1,0 +1,12 @@
+[package]
+name = "wordcraft-oo-bridge"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Optional sidecar bridge for invoking ONLYOFFICE's x2t document converter."
+
+[lints]
+workspace = true
+
+[dependencies]

@@ -1,0 +1,12 @@
+[package]
+name = "bharat-base"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Access-style relational table & query core for Bharat Office: typed schemas, primary keys, CRUD, filter/sort, and CSV export."
+
+[lints]
+workspace = true
+
+[dependencies]
+serde = { workspace = true }

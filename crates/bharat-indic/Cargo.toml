@@ -1,0 +1,11 @@
+[package]
+name = "bharat-indic"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Indian-audience utilities for Bharat Office: 22 Scheduled Languages, Rupee/Lakh-Crore formatting, Rupees-in-words, and Devanagari phonetic transliteration."
+
+[lints]
+workspace = true
+
+[dependencies]

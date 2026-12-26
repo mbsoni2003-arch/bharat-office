@@ -1,0 +1,45 @@
+[package]
+name = "bharat-office"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+description = "Bharat Office — Indian-first MS Office–style suite powered by bharat-design, bharat-icons, bharat-indic, bharat-templates, WordCraft engine, and ONLYOFFICE x2t."
+
+[lints]
+workspace = true
+
+[features]
+default = ["oo-engine"]
+oo-engine = ["wordcraft-engine/oo-engine"]
+
+[dependencies]
+eframe = { workspace = true, features = ["default_fonts", "wgpu", "clipboard", "wayland", "x11"] }
+egui = { workspace = true }
+image = { version = "0.25", default-features = false, features = ["png"] }
+rfd = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+ureq = "3.5.0"
+zip = { workspace = true }
+bharat-design = { workspace = true }
+bharat-icons = { workspace = true }
+bharat-indic = { workspace = true }
+bharat-templates = { workspace = true }
+bharat-canvas = { workspace = true }
+bharat-dialogs = { workspace = true }
+bharat-ribbon = { workspace = true }
+bharat-panes = { workspace = true }
+bharat-backstage = { workspace = true }
+bharat-base = { path = "../../crates/bharat-base" }
+bharat-calc = { workspace = true }
+bharat-mail = { path = "../../crates/bharat-mail" }
+bharat-notes = { path = "../../crates/bharat-notes" }
+bharat-shell = { workspace = true }
+bharat-slides = { workspace = true }
+wordcraft-doc = { workspace = true }
+wordcraft-engine = { workspace = true }
+wordcraft-fonts = { workspace = true }
+wordcraft-formats = { workspace = true }
+wordcraft-layout = { workspace = true }
+wordcraft-render = { workspace = true }
