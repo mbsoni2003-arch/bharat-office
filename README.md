@@ -6,6 +6,25 @@ A fast, sovereign, pure-Rust desktop office suite inspired by **Microsoft Office
 
 ---
 
+## Screenshots
+
+| **Bharat Calc — Insert Chart Studio** | **Bharat Calc — Formulas & Function Library** |
+| :---: | :---: |
+| ![Bharat Calc Chart Studio](assets/screenshots/bharat-calc-chart-studio.png) | ![Bharat Calc Formulas](assets/screenshots/bharat-calc-formulas.png) |
+
+| **Bharat Slides — Design & Live Themes** | **Bharat Slides — Animations & Thumbnails** |
+| :---: | :---: |
+| ![Bharat Slides Design](assets/screenshots/bharat-slides-design.png) | ![Bharat Slides Animations](assets/screenshots/bharat-slides-animations.png) |
+
+**Bharat Writer — Obsidian Tiranga Dark Ribbon (Home & Layout)**
+
+![Bharat Writer Home Ribbon](assets/screenshots/bharat-writer-home-dark.png)
+![Bharat Writer Layout Ribbon](assets/screenshots/bharat-writer-layout-dark.png)
+
+> *Note: Screenshots include early-build captures for visual reference; current builds add full Office 2007 subfunction dialogs, SmartArt Studio, lossless `.xlsx`/`.pptx` round-trip persistence, and the OfficeCLI AI Slides Agent.*
+
+---
+
 ## Key Features
 
 ### Bharat Writer (Word alternative)
